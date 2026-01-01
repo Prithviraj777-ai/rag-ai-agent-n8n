@@ -1,0 +1,38 @@
+┌──────────────────────┐
+│   Google Drive       │
+│ (PDF / Documents)    │
+└──────────┬───────────┘
+           │
+           ▼
+┌────────────────────────────┐
+│  Pre_Data_Processing       │
+│  (n8n Workflow)            │
+│                            │
+│  • File detection          │
+│  • Parsing                 │
+│  • Embeddings (Gemini)     │
+└──────────┬─────────────────┘
+           │
+           ▼
+┌──────────────────────┐
+│   Pinecone            │
+│   Vector Database     │
+└──────────┬───────────┘
+           ▲
+           │
+┌──────────┴─────────────────┐
+│  Final_Rag_Agent            │
+│  (n8n Workflow)             │
+│                             │
+│  • Chat Trigger             │
+│  • AI Agent                 │
+│  • Vector Retrieval         │
+│  • Gemini Response          │
+└──────────┬─────────────────┘
+           │
+           ▼
+┌──────────────────────┐
+│   User Response       │
+│  (Grounded Answer)   │
+└──────────────────────┘
+
